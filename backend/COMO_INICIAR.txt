@@ -1,0 +1,20 @@
+COMO INICIAR A APLICACAO:
+
+1. Abra um terminal CMD (não PowerShell para evitar problemas com &&)
+   
+2. Navegue até a pasta:
+   cd C:\Projetos\projetoJava\backend
+
+3. Execute:
+   mvn spring-boot:run
+
+4. Aguarde a mensagem "Started SistemaFarmaciaApplication"
+
+5. Acesse no navegador:
+   http://localhost:3000/swagger-ui/index.html
+
+IMPORTANTE:
+- Certifique-se de que o PostgreSQL está rodando
+- Certifique-se de que o banco "projetoJavaB" existe
+- Se houver erros, verifique os logs que aparecem no terminal
+
